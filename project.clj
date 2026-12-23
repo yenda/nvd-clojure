@@ -36,10 +36,10 @@
                              [lein-codox "0.10.7"]]
                    :eastwood {:add-linters [:boxed-math
                                             :performance]}
-                   :dependencies [[clj-kondo "2026.10.26"]
+                   :dependencies [[clj-kondo "2026.12.07"]
                                   [commons-collections "20040616"]]}
              :ci {:pedantic? :abort}
-             :clj-kondo {:dependencies [[clj-kondo "2026.10.26"]]}
+             :clj-kondo {:dependencies [[clj-kondo "2026.12.07"]]}
              :skip-self-check {:jvm-opts ["-Dnvd-clojure.internal.skip-self-check=true"]}}
   :deploy-repositories [["clojars" {:url "https://clojars.org/repo"
                                     :username :env/clojars_username
